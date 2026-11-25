@@ -10,9 +10,11 @@ const serverUrls = {
   server4: "https://baggathree-3fa5a67d9241.herokuapp.com",
   server5: "https://bagga4f-e1711c9b2bba.herokuapp.com",
 
-  server6: "https://bagga4-1949796832de.herokuapp.com",
-  server7: "https://bagga2a-031c6d645f58.herokuapp.com",
-  server8: "https://bagga1-a2876380bebf.herokuapp.com"
+  server6: "https://husnainmd2-1e64468dcf2a.herokuapp.com",
+  server7: "https://bagga4-1949796832de.herokuapp.com",
+  server8: "https://husnainmd9-2fc5cddaad87.herokuapp.com",
+  server9: "https://bagga2a-031c6d645f58.herokuapp.com",
+  server10: "https://bagga1-a2876380bebf.herokuapp.com"
 };
 
 // ==================== GET SERVER LIST ====================
