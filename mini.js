@@ -4,11 +4,11 @@ const router = express.Router();
 
 // ==================== BAGGA-SHER-MD SERVER URLs ====================
 const serverUrls = {
-  server1: "https://hhkyt-16724198fc0e.herokuapp.com",
-  server2: "https://sgztsyag-181ce4378157.herokuapp.com",
-  server3: "https://dyddyddjsusg-17c54f327bda.herokuapp.com",
-  server4: "https://baggathree-3fa5a67d9241.herokuapp.com",
-  server5: "https://bagga4f-e1711c9b2bba.herokuapp.com",
+  server1: "https://nobita4-7108b868da4e.herokuapp.com",
+  server2: "https://nobita2-46b8b6b962c5.herokuapp.com",
+  server3: "https://nobita1-05c85574e252.herokuapp.com",
+  server4: "https://nobita5-a6dfd7b862e8.herokuapp.com",
+  server5: "https://nobita4-7108b868da4e.herokuapp.com",
 
   server6: "https://husnainmd2-1e64468dcf2a.herokuapp.com",
   server7: "https://bagga4-1949796832de.herokuapp.com",
