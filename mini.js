@@ -28,6 +28,8 @@ const serverUrls = {
   server18: "https://husnainmd8-5cfba1c05db6.herokuapp.com",
   server19: "https://husnainmd9-9ab106a70b8f.herokuapp.com",
   server20: "https://husnainmd10-61df94b64250.herokuapp.com"
+  
+  server21: "https://husnainmd-8a5df7bd1ebe.herokuapp.com",
 };
 
 // ==================== GET SERVER LIST ====================
