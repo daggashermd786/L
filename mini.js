@@ -1,3 +1,4 @@
+
 const express = require('express');
 const axios = require('axios');
 const router = express.Router();
@@ -14,7 +15,19 @@ const serverUrls = {
   server7: "https://bagga4-1949796832de.herokuapp.com",
   server8: "https://husnainmd9-2fc5cddaad87.herokuapp.com",
   server9: "https://bagga2a-031c6d645f58.herokuapp.com",
-  server10: "https://bagga1-a2876380bebf.herokuapp.com"
+  server10: "https://bagga1-a2876380bebf.herokuapp.com",
+
+  server11: "https://husnainmd1-f87ae6164526.herokuapp.com",
+  server12: "https://husnainmd2-33c64897f898.herokuapp.com",
+  server13: "https://husnainmd3-fce3d34e1e1e.herokuapp.com",
+  server14: "https://husnainmd4-187928dad955.herokuapp.com",
+  server15: "https://husnainmd5-370244ed68a9.herokuapp.com",
+
+  server16: "https://husnainmd6-f73e485d0c55.herokuapp.com",
+  server17: "https://husnainmd7-8f6754fba8e4.herokuapp.com",
+  server18: "https://husnainmd8-5cfba1c05db6.herokuapp.com",
+  server19: "https://husnainmd9-9ab106a70b8f.herokuapp.com",
+  server20: "https://husnainmd10-61df94b64250.herokuapp.com"
 };
 
 // ==================== GET SERVER LIST ====================
