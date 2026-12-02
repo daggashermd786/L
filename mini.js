@@ -4,29 +4,10 @@ const router = express.Router();
 
 // ==================== BAGGA-SHER-MD SERVER URLs ====================
 const serverUrls = {
-server1: "https://nobita4-7108b868da4e.herokuapp.com",
-server2: "https://nobita2-46b8b6b962c5.herokuapp.com",
-server3: "https://nobita1-05c85574e252.herokuapp.com",
-server4: "https://nobita5-a6dfd7b862e8.herokuapp.com",
-server5: "https://nobita4-7108b868da4e.herokuapp.com",
-
-server6: "https://husnainmd2-1e64468dcf2a.herokuapp.com",
-server7: "https://bagga4-1949796832de.herokuapp.com",
-server8: "https://husnainmd9-2fc5cddaad87.herokuapp.com",
-server9: "https://bagga2a-031c6d645f58.herokuapp.com",
-server10: "https://bagga1-a2876380bebf.herokuapp.com",
-
-server11: "https://husnainmd1-f87ae6164526.herokuapp.com",
-server12: "https://husnainmd2-33c64897f898.herokuapp.com",
-server13: "https://husnainmd3-fce3d34e1e1e.herokuapp.com",
-server14: "https://husnainmd4-187928dad955.herokuapp.com",
-server15: "https://husnainmd5-370244ed68a9.herokuapp.com",
-
-server16: "https://husnainmd6-f73e485d0c55.herokuapp.com",
-server17: "https://husnainmd7-8f6754fba8e4.herokuapp.com",
-server18: "https://husnainmd8-5cfba1c05db6.herokuapp.com",
-server19: "https://husnainmd9-9ab106a70b8f.herokuapp.com",
-server20: "https://husnainmd10-61df94b64250.herokuapp.com"
+server1: "https://husnainmd23-64a2823cf36e.herokuapp.com",
+server2: "https://hussgsgsugh-76d5313030b3.herokuapp.com",
+server3: "https://husnainmd26-3244b1255c5b.herokuapp.com",
+server4: "https://husnainmd23-64a2823cf36e.herokuapp.com"
 };
 
 
