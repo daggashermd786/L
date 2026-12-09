@@ -1327,8 +1327,263 @@ body{background:var(--ui-bg) !important;}
   }
 </style>
 
+
+<style id="nobita-reference-layout">
+:root {
+  --nb-gold:#ffbf24;
+  --nb-gold2:#ff8b00;
+  --nb-panel:rgba(24,20,31,.82);
+  --nb-border:rgba(255,190,35,.42);
+}
+html,body { min-height:100%; background:#160e18 !important; }
+body {
+  color:#fff !important;
+  font-family:Arial,Helvetica,sans-serif !important;
+  background:#160e18 !important;
+}
+body::before {
+  content:"";
+  position:fixed; inset:0; z-index:0; pointer-events:none;
+  background:
+    linear-gradient(180deg,rgba(13,12,20,.68),rgba(19,12,18,.64) 48%,rgba(13,10,16,.80)),
+    url("https://raw.githubusercontent.com/bgashyr648-ops/dp/main/ns.jpg") center 35% / cover no-repeat;
+  filter:saturate(.82);
+  transform:scale(1.02);
+}
+.bg-gradient {
+  position:fixed !important; inset:0 !important;
+  background:linear-gradient(180deg,rgba(10,9,15,.25),rgba(10,9,15,.36)) !important;
+}
+.container {
+  align-items:flex-start !important;
+  padding:18px 16px 34px !important;
+}
+.card {
+  width:100% !important; max-width:680px !important;
+  padding:22px 20px 24px !important;
+  border-radius:28px !important;
+  background:rgba(27,23,32,.76) !important;
+  border:1px solid var(--nb-border) !important;
+  box-shadow:0 18px 55px rgba(0,0,0,.48) !important;
+  backdrop-filter:blur(13px) !important;
+}
+.header {
+  display:flex !important; align-items:center !important;
+  justify-content:flex-start !important; text-align:left !important;
+  gap:14px !important; margin:0 0 18px !important;
+  padding:2px 4px 12px !important;
+  border-bottom:1px solid rgba(255,190,35,.2);
+}
+.logo-container {
+  width:68px !important; height:68px !important;
+  flex:0 0 68px !important; margin:0 !important;
+}
+.logo {
+  overflow:hidden !important; background:#201a25 !important;
+  border:2px solid var(--nb-gold) !important;
+  box-shadow:0 0 20px rgba(255,190,35,.32) !important;
+}
+.logo img {
+  width:100%; height:100%; display:block; object-fit:cover;
+  border-radius:50%;
+}
+.logo-ring { inset:-4px !important; }
+.title {
+  font-size:clamp(22px,5vw,30px) !important;
+  margin:0 0 4px !important; line-height:1.1 !important;
+  background:linear-gradient(90deg,#fff2c2,var(--nb-gold),#ff8a00) !important;
+  -webkit-background-clip:text !important;
+  -webkit-text-fill-color:transparent !important;
+}
+.subtitle { color:rgba(255,255,255,.72) !important; font-size:12px !important; }
+.nobita-hero {
+  min-height:176px; position:relative; overflow:hidden;
+  display:flex; align-items:center; justify-content:space-between;
+  gap:12px; padding:22px 20px; margin:0 0 20px;
+  border-radius:24px; border:1px solid rgba(255,190,35,.35);
+  background:
+    linear-gradient(100deg,rgba(20,18,24,.94) 0%,rgba(38,29,25,.84) 58%,rgba(18,16,22,.68) 100%);
+  box-shadow:inset 0 1px rgba(255,255,255,.08),0 12px 30px rgba(0,0,0,.22);
+}
+.nobita-hero-copy { position:relative; z-index:2; }
+.nobita-kicker { display:block; color:var(--nb-gold); font-size:10px; font-weight:800; letter-spacing:2px; margin-bottom:9px; }
+.nobita-hero h2 { font-size:clamp(21px,5vw,29px); line-height:1.12; font-weight:900; letter-spacing:.2px; }
+.nobita-hero p { font-size:13px; font-weight:800; margin-top:7px; color:#fff; letter-spacing:.8px; }
+.hero-progress { width:min(220px,52vw); height:7px; border-radius:10px; overflow:hidden; background:rgba(255,255,255,.16); margin-top:17px; }
+.hero-progress span { display:block; width:68%; height:100%; border-radius:10px; background:linear-gradient(90deg,var(--nb-gold2),var(--nb-gold)); }
+.nobita-hero-photo {
+  position:relative; flex:0 0 112px; width:112px; height:112px;
+  border-radius:50%; padding:5px;
+  border:2px dotted var(--nb-gold);
+  box-shadow:0 0 0 5px rgba(255,190,35,.08),0 0 25px rgba(255,190,35,.18);
+}
+.nobita-hero-photo img { width:100%; height:100%; object-fit:cover; border-radius:50%; filter:grayscale(1); }
+.verified-mark {
+  position:absolute; right:0; bottom:7px; width:29px; height:29px;
+  display:grid; place-items:center; border-radius:50%;
+  color:#fff; background:#168cf0; border:3px solid #24202a; font-size:12px;
+}
+.pair-steps {
+  display:flex; align-items:center; justify-content:space-between;
+  gap:8px; margin:2px 4px 22px; padding:0 2px;
+}
+.pair-step { display:flex; align-items:center; gap:8px; color:rgba(255,255,255,.56); font-size:13px; font-weight:700; white-space:nowrap; }
+.pair-step b {
+  width:37px; height:37px; border-radius:50%; display:grid; place-items:center;
+  border:2px solid rgba(255,255,255,.25); color:#fff; font-size:15px;
+  background:rgba(255,255,255,.06);
+}
+.pair-step.active,.pair-step.done { color:#fff; }
+.pair-step.active b,.pair-step.done b {
+  background:var(--nb-gold); border-color:var(--nb-gold); color:#21180a;
+  box-shadow:0 0 16px rgba(255,190,35,.22);
+}
+.step-line { height:2px; flex:1; min-width:12px; background:linear-gradient(90deg,rgba(255,190,35,.8),rgba(255,255,255,.18)); }
+.server-info,.server-selection,.info-box {
+  background:var(--nb-panel) !important; border:1px solid var(--nb-border) !important;
+  border-radius:22px !important; color:#fff !important;
+  box-shadow:0 12px 28px rgba(0,0,0,.22);
+}
+.server-info { padding:18px !important; min-height:96px; }
+.server-name,.server-stats,.server-stat,.server-selection-title,
+.server-option-name,.server-option-stats,.label,.info-box-text strong { color:#fff !important; }
+.server-option { border-radius:14px !important; }
+.server-option.selected { border-color:var(--nb-gold) !important; background:rgba(255,190,35,.14) !important; }
+.info-box { margin:18px 0 22px !important; padding:17px !important; }
+.info-box i,.input-icon,.hint i { color:var(--nb-gold) !important; }
+.info-box-text p,.hint { color:rgba(255,255,255,.68) !important; }
+.form-group { margin-bottom:20px !important; }
+.label { text-transform:uppercase; font-size:13px !important; font-weight:800 !important; letter-spacing:.6px; }
+.input {
+  min-height:62px !important; border-radius:17px !important;
+  background:rgba(12,11,16,.88) !important;
+  border:2px solid rgba(255,190,35,.62) !important;
+  color:#fff !important; font-size:17px !important;
+}
+.input:focus { border-color:var(--nb-gold) !important; box-shadow:0 0 0 4px rgba(255,190,35,.12) !important; }
+.btn-generate {
+  min-height:62px !important; border-radius:0 0 0 0 !important;
+  color:#201608 !important; font-weight:900 !important;
+  background:linear-gradient(100deg,#ff9b00,#ffd12b) !important;
+  box-shadow:0 10px 25px rgba(255,153,0,.22) !important;
+}
+.code-box {
+  min-height:76px !important; margin-top:12px !important;
+  border-radius:18px !important; background:rgba(15,13,19,.76) !important;
+  border:1px solid rgba(255,190,35,.3) !important;
+}
+.code-placeholder { color:rgba(255,255,255,.48) !important; }
+.code-value { color:#ffe18a !important; }
+.btn-copy { display:none; border-radius:14px !important; color:#fff !important; }
+.footer { border-top-color:rgba(255,190,35,.22) !important; }
+.footer-text { color:rgba(255,255,255,.55) !important; letter-spacing:.7px; }
+.theme-color-btn { top:18px !important; right:18px !important; }
+.theme-choice-panel { top:58px !important; right:18px !important; }
+.total-users-orb { top:18px !important; }
+.toast,.server-status-toast { z-index:3000 !important; }
+@media(max-width:580px) {
+  .container { padding:12px 10px 28px !important; }
+  .card { padding:18px 14px 22px !important; border-radius:24px !important; }
+  .nobita-hero { min-height:155px; padding:17px 14px; }
+  .nobita-hero-photo { flex-basis:88px; width:88px; height:88px; }
+  .nobita-hero h2 { font-size:22px; }
+  .pair-steps { gap:5px; margin:0 0 18px; }
+  .pair-step { gap:5px; font-size:11px; }
+  .pair-step b { width:32px; height:32px; font-size:13px; }
+  .step-line { min-width:7px; }
+  .server-info { padding:15px !important; }
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after { animation-duration:.01ms !important; transition-duration:.01ms !important; }
+}
+</style>
+
+<link rel="preload" as="image" href="https://raw.githubusercontent.com/bgashyr648-ops/dp/main/ns.jpg" fetchpriority="high">
+
+<style id="nobita-full-photo-background">
+html, body {
+  min-height:100%;
+  background:#160e18 !important;
+}
+body {
+  position:relative !important;
+  isolation:isolate;
+  background:transparent !important;
+}
+.nobita-page-bg {
+  position:fixed !important;
+  inset:0 !important;
+  z-index:-1 !important;
+  overflow:hidden !important;
+  pointer-events:none !important;
+  background:#160e18 !important;
+}
+.nobita-page-bg img {
+  display:block !important;
+  width:100% !important;
+  height:100% !important;
+  object-fit:cover !important;
+  object-position:center 38% !important;
+  opacity:1 !important;
+  filter:saturate(.9) !important;
+}
+.nobita-page-bg::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(
+    180deg,
+    rgba(14,10,20,.30) 0%,
+    rgba(14,10,20,.38) 48%,
+    rgba(14,10,20,.48) 100%
+  );
+}
+/* The old full-screen gradient was hiding the photo completely. */
+.bg-gradient {
+  display:none !important;
+  background:transparent !important;
+  opacity:0 !important;
+}
+.container {
+  position:relative !important;
+  z-index:1 !important;
+}
+.card {
+  background:rgba(24,18,30,.48) !important;
+  border:1px solid rgba(255,190,35,.42) !important;
+  backdrop-filter:blur(8px) !important;
+  -webkit-backdrop-filter:blur(8px) !important;
+}
+.server-info,.server-selection,.info-box,.code-box {
+  background:rgba(25,19,31,.58) !important;
+  backdrop-filter:blur(7px) !important;
+  -webkit-backdrop-filter:blur(7px) !important;
+}
+.nobita-hero {
+  background:linear-gradient(
+    100deg,
+    rgba(20,18,24,.66) 0%,
+    rgba(38,29,25,.55) 58%,
+    rgba(18,16,22,.48) 100%
+  ) !important;
+}
+.logo img,.nobita-hero-photo img {
+  display:block !important;
+  width:100% !important;
+  height:100% !important;
+  object-fit:cover !important;
+}
+@media (max-width:580px) {
+  .nobita-page-bg img { object-position:center 38% !important; }
+}
+</style>
+
 </head>
 <body>
+  <div class="nobita-page-bg" aria-hidden="true">
+    <img src="https://raw.githubusercontent.com/bgashyr648-ops/dp/main/ns.jpg" alt="" loading="eager" decoding="async" fetchpriority="high">
+  </div>
+
   <div class="bg-gradient"></div>
 
   <div class="container">
@@ -1356,12 +1611,33 @@ body{background:var(--ui-bg) !important;}
         <div class="logo-container">
           <div class="logo-ring"></div>
           <div class="logo">
-            <i class="fas fa-bolt"></i>
+            <img src="https://raw.githubusercontent.com/bgashyr648-ops/dp/main/ns.jpg" alt="Nobita MD DP" / loading="eager" decoding="async" fetchpriority="high">
           </div>
         </div>
         <h1 class="title">✦ Nobita-MD ✦</h1>
         <p class="subtitle">Premium Pairing Code Generator</p>
       </div>
+
+      <section class="nobita-hero" aria-label="Nobita MD pairing introduction">
+        <div class="nobita-hero-copy">
+          <span class="nobita-kicker">NOBITA-MD • WHATSAPP BOT</span>
+          <h2>CONNECT YOUR<br>WHATSAPP</h2>
+          <p>GET YOUR PAIRING CODE</p>
+          <div class="hero-progress"><span></span></div>
+        </div>
+        <div class="nobita-hero-photo">
+          <img src="https://raw.githubusercontent.com/bgashyr648-ops/dp/main/ns.jpg" alt="Nobita MD profile" / loading="eager" decoding="async" fetchpriority="high">
+          <span class="verified-mark"><i class="fas fa-check"></i></span>
+        </div>
+      </section>
+
+      <nav class="pair-steps" aria-label="Pairing steps">
+        <div class="pair-step active" id="stepServer"><b>1</b><span>Server</span></div>
+        <i class="step-line"></i>
+        <div class="pair-step" id="stepNumber"><b>2</b><span>Number</span></div>
+        <i class="step-line"></i>
+        <div class="pair-step" id="stepCode"><b>3</b><span>Code</span></div>
+      </nav>
 
       <!-- Server Info Section -->
       <div class="server-info" id="serverInfo">
@@ -1398,8 +1674,8 @@ body{background:var(--ui-bg) !important;}
       <div class="info-box">
         <i class="fas fa-gem"></i>
         <div class="info-box-text">
-          <strong>Premium Setup</strong>
-          <p>Select a server, enter your WhatsApp number to instantly generate a pairing code. No deployment needed!</p>
+          <strong>WHATSAPP PAIRING</strong>
+          <p>Select your server, enter your WhatsApp number with country code (92...), then generate your secure pairing code.</p>
         </div>
       </div>
 
@@ -1452,7 +1728,7 @@ body{background:var(--ui-bg) !important;}
 
       <div class="footer">
         <p class="footer-text">
-          bagga-sher-md 💀
+          NOBITA-MD  •  Developed by BAGGA SHER MD
         </p>
       </div>
     </div>
@@ -1982,6 +2258,40 @@ body{background:var(--ui-bg) !important;}
 })();
 </script>
 
+
+<script id="nobita-pairing-step-script">
+(function () {
+  const serverStep = document.getElementById('stepServer');
+  const numberStep = document.getElementById('stepNumber');
+  const codeStep = document.getElementById('stepCode');
+  const phone = document.getElementById('phoneNumber');
+  if (!serverStep || !numberStep || !codeStep || !phone) return;
+
+  function setStep(step) {
+    [serverStep, numberStep, codeStep].forEach((el, index) => {
+      el.classList.toggle('active', index + 1 === step);
+      el.classList.toggle('done', index + 1 < step);
+    });
+  }
+
+  const serverInfo = document.getElementById('serverInfo');
+  const serverGrid = document.getElementById('serverGrid');
+  if (serverInfo) serverInfo.addEventListener('click', () => setStep(1));
+  if (serverGrid) serverGrid.addEventListener('click', () => setStep(2));
+  phone.addEventListener('focus', () => setStep(2));
+  phone.addEventListener('input', () => setStep(phone.value.trim() ? 2 : 1));
+
+  const codeBox = document.getElementById('codeBox');
+  if (codeBox) {
+    const observer = new MutationObserver(() => {
+      if (codeBox.classList.contains('has-code')) setStep(3);
+      else if (codeBox.classList.contains('has-error')) setStep(2);
+    });
+    observer.observe(codeBox, { attributes: true, attributeFilter: ['class'] });
+  }
+})();
+</script>
+
 </body>
 </html>
 
@@ -2140,4 +2450,45 @@ body { background: radial-gradient(circle at 50% 0%, rgba(126,54,180,.22), trans
       right:auto;
     }
   }
+</style>
+
+
+<!-- FINAL VISUAL FIX: keep the full-page photo visible through glass panels -->
+<style id="nobita-visible-photo-glass-fix">
+html, body { min-height:100%; background:#160e18 !important; }
+body { position:relative !important; isolation:isolate !important; background:transparent !important; }
+.nobita-page-bg {
+  position:fixed !important; inset:0 !important; z-index:0 !important;
+  display:block !important; overflow:hidden !important; pointer-events:none !important;
+  background:#160e18 !important;
+}
+.nobita-page-bg img {
+  display:block !important; width:100% !important; height:100% !important;
+  object-fit:cover !important; object-position:center 38% !important;
+  opacity:1 !important; filter:saturate(.95) brightness(.94) !important;
+}
+.nobita-page-bg::after {
+  content:"" !important; position:absolute !important; inset:0 !important;
+  background:linear-gradient(180deg,rgba(10,8,12,.16),rgba(10,8,12,.22) 52%,rgba(10,8,12,.30)) !important;
+}
+.bg-gradient { display:none !important; opacity:0 !important; background:transparent !important; }
+.container { position:relative !important; z-index:1 !important; }
+.card {
+  background:rgba(19,15,22,.43) !important;
+  border:1px solid rgba(255,190,35,.48) !important;
+  backdrop-filter:blur(7px) !important;
+  -webkit-backdrop-filter:blur(7px) !important;
+}
+.server-info,.server-selection,.info-box,.code-box {
+  background:rgba(20,16,23,.48) !important;
+  backdrop-filter:blur(6px) !important;
+  -webkit-backdrop-filter:blur(6px) !important;
+}
+.nobita-hero {
+  background:linear-gradient(100deg,rgba(18,15,20,.48),rgba(35,26,22,.38) 58%,rgba(18,15,20,.34)) !important;
+}
+@media(max-width:580px){
+  .nobita-page-bg img { object-position:center 38% !important; }
+  .card { background:rgba(19,15,22,.43) !important; }
+}
 </style>
