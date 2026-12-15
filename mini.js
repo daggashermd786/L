@@ -46,7 +46,9 @@ const serverUrls = {
   server33: "https://hamids2-0080b4163755.herokuapp.com",
   server34: "https://husnain751-189e8c9cfd7e.herokuapp.com",
   server35:  "https://hasnainmd1-064dda2adbc9.herokuapp.com",
-  server36: "https://hamids1-650922e9c1f1.herokuapp.com"
+  server36:  "https://hasnainmd-e949858faf9f.herokuapp.com",
+  
+  server37: "https://hamids1-650922e9c1f1.herokuapp.com"
 };
     
 
