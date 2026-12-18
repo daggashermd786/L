@@ -1,24 +1,23 @@
+
 const express = require('express');
 const axios = require('axios');
 const router = express.Router();
 
-// ==================== BAGGA-SHER-MD SERVER URLs ====================    
+// ==================== BAGGA-SHER-MD SERVER URLs ====================
+
 const serverUrls = {
   server1: "https://hshsgsysysgs-d9c3a39c4f4d.herokuapp.com",
   server2: "https://hiuyhjo-ef6258331355.herokuapp.com",
   server3: "https://hsusgsysgsg-3e3ea68cb55f.herokuapp.com",
   server4: "https://hfchhfgy-101639329967.herokuapp.com",
   server5: "https://hytguyfyy-8d1ae4e7a77b.herokuapp.com",
+
   server6: "https://huffhyfg-f5a5fe148c42.herokuapp.com",
   server7: "https://hiugguyf-461a28b8caad.herokuapp.com",
   server8: "https://hytgutfytg-c983e9118566.herokuapp.com",
   server9: "https://jhggytfgy-4a1a07d64319.herokuapp.com",
   server10: "https://kyvjuyfyu-71d2ef0ab3ea.herokuapp.com"
 };
-
-// Keep your existing servers variable/logic here
-res.json({ servers });
-
 
 // ==================== GET SERVER LIST ====================
 router.get('/servers', (req, res) => {
@@ -28,7 +27,8 @@ router.get('/servers', (req, res) => {
         url: serverUrls[key]
     }));
 
-
+    res.json({ servers });
+});
 
 // ==================== GET SERVER STATUS ====================
 router.get('/status/:serverId', async (req, res) => {
@@ -136,3 +136,4 @@ router.get('/random', (req, res) => {
 });
 
 module.exports = router;
+      
