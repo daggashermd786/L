@@ -5,7 +5,6 @@ const router = express.Router();
 // ==================== BAGGA-SHER-MD SERVER URLs ====================
 
     res.json({ servers });
-});const serverUrls = {
 const serverUrls = {
   server1: "https://hshsgsysysgs-d9c3a39c4f4d.herokuapp.com",
   server2: "https://hiuyhjo-ef6258331355.herokuapp.com",
