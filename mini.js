@@ -17,7 +17,8 @@ const serverUrls = {
   server8: "https://hytgutfytg-c983e9118566.herokuapp.com",
   server9: "https://jhggytfgy-4a1a07d64319.herokuapp.com",
  server10: "https://hjagsysysgsy-79f36976c6a7.herokuapp.com",
- server11: "https://kyvjuyfyu-71d2ef0ab3ea.herokuapp.com"
+ server11: "https://husnainx1-b76ec4c1b165.herokuapp.com",
+ server12: "https://kyvjuyfyu-71d2ef0ab3ea.herokuapp.com"
 };
 
 // ==================== GET SERVER LIST ====================
